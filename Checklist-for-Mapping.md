@@ -36,4 +36,4 @@ List of things to tick off when making a room and/or area.
 ### Things that make Travis mad
 * Pipes that face the wrong damn direction or mismatch.
 * Wires with incorrect Dir vars. Use icon-states.
-* using the Step_X or Step_Y var. Use Pixel_ instead.
+* Using the Step_X or Step_Y var. Use Pixel_ instead.
