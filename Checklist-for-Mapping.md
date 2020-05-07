@@ -1,6 +1,7 @@
 List of things to tick off when making a room and/or area.
 
 ## Checklist
+
 ### Important
 * APC (And working wires)
 * Vent, Scrubber and working pipes
@@ -14,6 +15,7 @@ List of things to tick off when making a room and/or area.
 * Request console
 * Intercomms
 * Security Cameras
+
 ### For consideration
 * Different kind of door
 * Player start landmarks
@@ -27,10 +29,14 @@ List of things to tick off when making a room and/or area.
 * Warning signs
 * Electrified window grilles for secure areas.
 * Reinforced wall for secure areas.
+
 ## Other
+
 ### Things to think about
 * How secure is the room? Easy or hard to break in? Should it be so? Windows, z levels, rooms on the other side of walls...
 * Is there too much empty space? Make the room smaller and use that space for something else perhaps, like maintenance tunnels
+* Are certain machinery linked properly? Levers and buttons need to be set up.
+
 ### Things that make Travis mad
 * Pipes that face the wrong damn direction or mismatch.
 * Wires with incorrect Dir vars. Use icon-states.
